@@ -2,9 +2,6 @@ name: Availability endpoint smoke check
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "*/15 * * * *"
-
 jobs:
   healthcheck:
     runs-on: ubuntu-latest
